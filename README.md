@@ -64,7 +64,7 @@ clip to the length you chose.
 
 ## Updates
 
-<img src="assets/update.png" alt="The update banner in the panel" width="240" align="right">
+<img src="assets/update.png" alt="The update banner in the panel" width="300" align="right">
 
 You don't need to come back here. Clip That checks this page for a new version by itself. When there
 is one, a green banner appears at the top of the panel. Click **Update** and it downloads, installs
