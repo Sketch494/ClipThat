@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "First release: voice clips, side panel, gallery and in-app updates.",
+  "pub_date": "2026-12-25T19:13:19.509Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQU9YVTkycHp2RWNYOTRrMXljWC94cE1xNnl1Q1VUU3hVM3FndWk3TXJhcUxidGxXQXJoZmUzM0pkclQ1c1VYNGNFMGNqRCsrc3oxUWx4R083MG5jb2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI1OTk4CWZpbGU6Q2xpcCBUaGF0XzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMApoU3pQb2xqMDkxeE5iQlIvQUNjMndmSUVJdGN1QlFqWk14UVAyNzgvdzJTUmNrMitLYU9nTXdxQUVFS2NOeUlSc2NISWwrRlIyLzYzVElFUmphVlZBQT09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.0.0/Clip-That-Setup.exe"
+    }
+  }
+}
