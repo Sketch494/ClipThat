@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "notes": "The installer now shows its icon in your browser's download list.",
+  "pub_date": "2026-12-25T19:21:07.477Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQUp4NHdFRER0T0tTSG9CV2dqeG1RSTZRS0s2bWx0aWhuZWpQWmhteFlQaGU4cy9JTXBUTjdJSmtUeUx2bVpBYUplc1dWSUJ5bUJpUFVFbW1raU5YeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI2NDY2CWZpbGU6Q2xpcCBUaGF0XzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpOWG95SzA2OGFUa2t2Y3NkTlkxT0xaMGlMSFVSMlY1UmQ3eVZpTDVuU3RDa1M3Tm1XdklyTldvaFM4cmNJdElmUU1ERjluZ2p5WWI2QTIrU0szUFdDZz09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.0.1/Clip-That-Setup.exe"
+    }
+  }
+}
