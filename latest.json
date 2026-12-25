@@ -1,0 +1,11 @@
+{
+  "version": "1.0.2",
+  "notes": "The 'update ready' banner, and licensing cleanup.",
+  "pub_date": "2026-12-25T19:33:03.222Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQVBMVkVhZUx2NG9SSmZmcXdaRUhzaHdINFBodmFWbFZ0OFpRVmptdzgyNUZjc1ZWSnNOZ0dqd0NNWSt6QnN6aXpJMXA0dnlHN1dnT1RtMzRuV2R6eXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI3MTgyCWZpbGU6Q2xpcCBUaGF0XzEuMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMgpOYVZsVWppNmNrbS8vdEJORXFSWlk2c3hWOWZkUFREVlFCVTJ1KzNMcXdzZ21SdG9tVUx4dkpqbE16dzhLUHVZU1dYeDRTUXNFZTl0OFhoaUxwalpBZz09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.0.2/Clip-That-Setup.exe"
+    }
+  }
+}
