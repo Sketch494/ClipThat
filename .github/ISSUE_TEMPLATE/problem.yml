@@ -1,0 +1,34 @@
+name: Report a problem
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Clip That version
+      description: It's at the bottom of the panel, under Updates
+      placeholder: 1.0.2
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: If it only happens in one game
+  - type: markdown
+    attributes:
+      value: Everyone can see this report. Check any screenshot for private chats before adding it.

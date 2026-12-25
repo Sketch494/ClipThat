@@ -1,0 +1,11 @@
+name: Suggest an idea
+description: Something you'd like Clip That to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Tell us what it would help you do
+    validations:
+      required: true
