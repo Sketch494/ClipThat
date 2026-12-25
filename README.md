@@ -33,4 +33,4 @@ If you downloaded it from this page, choose **More info**, then **Run anyway**.
 - **It doesn't work in one game:** if that game runs as administrator, run Clip That as
   administrator too.
 
-Licensed under GPL-3.0. A fan project, not made or endorsed by NVIDIA.
+© 2026 Sketch494. All rights reserved (see [LICENSE](LICENSE)) — free to use, but please don’t re-upload or redistribute it. A fan project, not made or endorsed by NVIDIA.
