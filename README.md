@@ -24,7 +24,7 @@ for you. Clip That listens for your phrase and tells NVIDIA Instant Replay to sa
 clip to the length you chose.
 
 <p align="center">
-  <img src="assets/demo.webp" alt="Clip That starts, its panel slides in, and saying “nvidia clip that” saves a clip" width="860">
+  <img src="assets/how-it-works.webp" alt="Clip That starts, its panel slides in, and saying “nvidia clip that” saves a clip" width="860">
 </p>
 
 ## What you get
@@ -64,7 +64,7 @@ clip to the length you chose.
 
 ## Updates
 
-<img src="assets/update.png" alt="The update banner in the panel" width="300" align="right">
+<img src="assets/update-banner.png" alt="The update banner in the panel" width="300" align="right">
 
 You don't need to come back here. Clip That checks this page for a new version by itself. When there
 is one, a green banner appears at the top of the panel. Click **Update** and it downloads, installs
