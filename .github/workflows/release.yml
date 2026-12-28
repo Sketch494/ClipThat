@@ -1,0 +1,20 @@
+# Turns a pushed version tag into a GitHub release. The tag's commit holds the finished
+# files (installer, latest.json, notes.md), pushed by the source repo's release script.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY.git" files
+      - run: >
+          gh release create "$GITHUB_REF_NAME" Clip-That-Setup.exe latest.json
+          --repo "$GITHUB_REPOSITORY" --verify-tag --latest
+          --title "Clip That ${GITHUB_REF_NAME#v}" --notes-file notes.md
+        working-directory: files

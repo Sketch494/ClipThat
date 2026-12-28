@@ -1,0 +1,25 @@
+Clip That
+
+Copyright (c) 2026 Sketch494. All rights reserved.
+
+This software is provided for personal use only.
+
+You MAY:
+  - download, install, and use Clip That on your own computers, at no charge.
+
+You MAY NOT, without written permission from the copyright holder:
+  - copy, redistribute, re-upload, mirror, sell, rent, or sublicense the app,
+    its installer, or any part of it;
+  - decompile, disassemble, reverse-engineer, or otherwise extract its source
+    code, scripts, or assets;
+  - publish modified versions, or reuse its code or assets in another project.
+
+Clip That is built on open-source components (including Tauri and other Rust and
+JavaScript libraries). Those components remain under their own licenses, which
+this notice does not change or override.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. The copyright holder is not liable for any claim, damage, or other
+liability arising from the software or its use.
+
+Clip That is a fan project. It is not made, sponsored, or endorsed by NVIDIA.

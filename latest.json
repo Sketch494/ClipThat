@@ -1,0 +1,11 @@
+{
+  "version": "1.1.1",
+  "notes": "Fixes clips triggering by themselves: a clip now needs real speech-level audio, so a silent or noisy mic can no longer set one off. Adds a --listen diagnostic.",
+  "pub_date": "2026-12-28T06:36:43.058Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQUgrajhyQ2dZNVVyNDArcnpVTWt1bGN0YlJIU2VBZWdqb0ZRRjFkR0xDVDZkZ0wwWUE2dUhHN3NXSERmdmVyWW12aVhqaFBNd3N0djBmMk9pTSszL3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5ODAxCWZpbGU6Q2xpcCBUaGF0XzEuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMQpqcUZMa0xoZVY4ektjRGtQbm96RGJxekFYdUVpS3Q0aEZQZVhPT25ZMVhnQXlEWW01cGVmOE1kYWRBVmtMTHJkc2RheXNDNVV0RGxpd08zV3RLV1pCdz09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.1.1/Clip-That-Setup.exe"
+    }
+  }
+}
