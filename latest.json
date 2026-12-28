@@ -1,0 +1,11 @@
+{
+  "version": "1.2.1",
+  "notes": "Adds a microphone picker for Whisper mode, under Use Whisper in Settings, so Whisper listens to the device you choose instead of the system default input.",
+  "pub_date": "2026-12-28T19:37:15.266Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQUFHeTRrMWRRWG4zNVNoUGxZQTJlblgwNFA1eXBYeXNMQ3JGejdGdTZ6dVRRcURDeXdBYUZEMW9DT3lhVVo4by9sM1FNSGw1RU9wRWVldkE0U3JqandvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg2NjM0CWZpbGU6Q2xpcCBUaGF0XzEuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMQp1UDZYQzY1QTRDR09TWllRMFBqTnlhb1Z4M3A5eUE4anBxdTRyaUJDN2lvT0w0UVZzZTdXa1dKZy9CZjJWU0I0TG5YRVduc1prTFBnUzQ2V2dKSDJCZz09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.2.1/Clip-That-Setup.exe"
+    }
+  }
+}
