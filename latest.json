@@ -1,0 +1,11 @@
+{
+  "version": "1.1.2",
+  "notes": "Stops false clips from non-speech audio: raises the speech-recognition rejection threshold so game, desktop and voice-changer audio is no longer mistaken for the clip phrase.",
+  "pub_date": "2026-12-28T18:42:41.953Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQUVYQm5hbjQ5bGtOOHYzaU5tOEpxMVVJUXVGS2NER1RVS3JGM2dvaGpXZFQ0YnVSSzVacGtxQ01aM2ZJMHpaTnp5WGFZbkpLVi9zTEMrNC93d3hRa0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgzMzYxCWZpbGU6Q2xpcCBUaGF0XzEuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMgoxd0hXOStTdXVHRnZDYklDTWxSdTc3enpKa2FMU2h4VWJiSG42MHVUcEg4d2xDQnpGdE5SWVlPUDBTSm1DU0JRMElBWVQ1ZGc3T0lPa0Jlakt2QWZBdz09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.1.2/Clip-That-Setup.exe"
+    }
+  }
+}
