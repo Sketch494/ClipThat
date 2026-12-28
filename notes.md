@@ -1,0 +1,1 @@
+Adds an optional Whisper speech engine. Turn on "Use Whisper" in Settings and pick a model to download. Whisper only matches words you actually say, so music and game audio can't set off clips the way the built-in recognizer could.

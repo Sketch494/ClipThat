@@ -1,0 +1,11 @@
+{
+  "version": "1.2.0",
+  "notes": "Adds an optional Whisper speech engine. Turn on \"Use Whisper\" in Settings and pick a model to download. Whisper only matches words you actually say, so music and game audio can't set off clips the way the built-in recognizer could.",
+  "pub_date": "2026-12-28T19:13:22.503Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQURpL3o4VUpENjJhZGtGQThoV3Q4QVZIZjBoMzJnM203aTFxdkJxdDJiM3RVeFVaRittVldpT21vYjZpaWdFSDA0UzlkcE03bHZHOGVLMzltUFhmMmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg1MjAxCWZpbGU6Q2xpcCBUaGF0XzEuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMApOeVFPWWhXUzhONDhNa3RYRmNXV1dnbk9rUnR2MUptZ2ZZNlVsQldUZERTNnJ2WTIvYURjTEJjcUdRc3BLaVRCVjUvNFl4NHZtd05VVE0xWDN0bytDdz09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.2.0/Clip-That-Setup.exe"
+    }
+  }
+}
