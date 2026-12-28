@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0",
+  "notes": "Custom voice lines can now send their clips to a folder you choose. Also fixes a bug where background mic noise could trigger clips by itself.",
+  "pub_date": "2026-12-28T06:10:13.117Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQU1MSjBlQXRQV1ExVEh1OUpObFpLYUM5aElUVVdzUnl5b0ZvblJmOXdDL1k4U2NQMHV4RlBPN2ZwUTI0L0pwckFmdEVlN0ZDTkFZZjRlaHhiM3NTV3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM4MjExCWZpbGU6Q2xpcCBUaGF0XzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMApjNlpROTNIRGUrQ1lHVExVK1pJdm8vaWpVbzBIS2xTenlRSG11OERVcVZBTzBNQUZSb2hKZ1VKc1U4V2xpKytZeXZnWGdBM3oxV0FBcERQbC9HYTdCUT09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.1.0/Clip-That-Setup.exe"
+    }
+  }
+}
