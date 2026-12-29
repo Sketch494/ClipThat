@@ -1,0 +1,1 @@
+Fixes clips firing on ordinary speech. The Windows engine now transcribes what you actually say and saves a clip only when your phrase is really in it, instead of forcing any sound to match the phrase. For the most accurate detection of hard words like nvidia, turn on Whisper in Settings.
