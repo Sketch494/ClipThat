@@ -1,0 +1,1 @@
+Your phrase works again. Clip That listens the way version 1 did, then checks that the words were really said before it clips. Whisper now uses the microphone on the first page and only runs for a moment when needed, instead of using the CPU nonstop.

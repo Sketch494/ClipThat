@@ -1,0 +1,11 @@
+{
+  "version": "1.2.4",
+  "notes": "Your phrase works again. Clip That listens the way version 1 did, then checks that the words were really said before it clips. Whisper now uses the microphone on the first page and only runs for a moment when needed, instead of using the CPU nonstop.",
+  "pub_date": "2026-12-29T01:25:53.841Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQUFhMUVISmhydk56ODc2VWlpU1NPNVRtOURmc1RTVW5nYmVkN0NvVmlpREt1ZUVPYXVkTjV2VTM5dzBKaGlyb0tBYTFiUDlaQWw1V2ZUWGhGUkNwSGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA3NTUyCWZpbGU6Q2xpcCBUaGF0XzEuMi40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuNApDSmhTVDJ5TStIYjBOZWRkSUNuK2FpSUdQSllZUi9GblllNGtLZXZ6R3RzVHo2V0lXTERsOGVCUThTNjFtZGxDWGVyNEZqc1IwdnNqY1ZNWGZTT0ZEQT09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.2.4/Clip-That-Setup.exe"
+    }
+  }
+}
