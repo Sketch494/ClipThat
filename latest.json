@@ -1,0 +1,11 @@
+{
+  "version": "1.2.3",
+  "notes": "Removes the Strictness setting, which no longer did anything now that a clip is saved only when your phrase is really heard. If nvidia clip that is not picked up, turn on Use Whisper in Settings and choose the Base (English) model.",
+  "pub_date": "2026-12-29T00:35:03.087Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQUdpSWthT3QvRzNqYm8wNjR2VXFZdmJOSVFGSU5aRnpCdG0rV1o1TlZqVnZ1d3BWYlVGUWFDZis3djM4UXdaQUI2eFZkdUNYUHAyM0pSSGhDYXQ3dndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA0NTAxCWZpbGU6Q2xpcCBUaGF0XzEuMi4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMwp4Wjg3L2xQM1BEazAyeXlvdzRSMVFKaHlRdUF1WU9IbFJHaHdiY0NOaHFzRzdvL2k2SWFLc1Vxd3NRdDdkVUJFZnloVExzQmhIRHlYS0VDc3JROGlDUT09Cg==",
+      "url": "https://github.com/Sketch494/Nvidia-Clip-That/releases/download/v1.2.3/Clip-That-Setup.exe"
+    }
+  }
+}

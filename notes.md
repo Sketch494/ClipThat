@@ -1,0 +1,1 @@
+Removes the Strictness setting, which no longer did anything now that a clip is saved only when your phrase is really heard. If nvidia clip that is not picked up, turn on Use Whisper in Settings and choose the Base (English) model.
