@@ -1,16 +1,18 @@
 # Clip That
 
-Say "nvidia clip that" and it saves the last 30 seconds of your screen. No buttons.
+Say "nvidia clip that" and it saves the last 30 seconds of your screen. You can use a key too if you don't feel like talking.
 
 **[Download for Windows](https://github.com/Sketch494/ClipThat/releases/latest/download/Clip-That-Setup.exe)** (free, 6 MB)
 
-<img src="assets/panel.png" alt="The Clip That panel" width="340"> <img src="assets/options.png" alt="The settings page" width="340">
+<img src="assets/home.png" alt="The Clip That panel" width="340"> <img src="assets/phrases.png" alt="The phrases page" width="340">
 
-It runs in the tray and keeps the last bit of your screen and sound in memory. When it hears your phrase it saves that as a video, and a little "Clip saved" box slides in on the right. If you never say the phrase, nothing gets saved.
+It runs in the tray and keeps the last bit of your screen and sound in memory. When it hears your phrase it saves that as a video, and a little "Clip saved" box slides in on the right. If you never say the phrase or press the key, nothing gets saved.
 
 - You can change the phrase or add more. A phrase can also have its own folder.
+- Saving a clip can have a key, and so can each of your folders. Set them on the Phrases page.
+- Say "start recording" and "stop recording" if you want a longer video. There's a button for it too.
 - Clips can be anywhere from 5 seconds to 10 minutes long. Longer ones use more memory.
-- Alt+Shift+C opens the panel, where you can watch, copy or delete your clips.
+- Alt+Shift+C opens the panel, where you can watch, trim, copy or delete your clips.
 - Clips go in `Videos\Clip That`, sorted by game and then by month.
 - Your voice is only listened to on your own PC. Your mic isn't in the clips unless you turn that on.
 
