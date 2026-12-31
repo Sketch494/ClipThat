@@ -14,7 +14,7 @@ body:
     attributes:
       label: Clip That version
       description: It's at the bottom of the panel, under Updates
-      placeholder: 1.0.2
+      placeholder: 1.3.0
     validations:
       required: true
   - type: dropdown
