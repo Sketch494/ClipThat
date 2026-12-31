@@ -1,44 +1,27 @@
-# Clip That
+<img src="assets/blood-icon.png" alt="The red Clip That icon" width="96">
 
-Say "nvidia clip that" and it saves the last 30 seconds of your screen. No buttons.
+# Clip That, Blood version
 
-**[Download for Windows](https://github.com/Sketch494/ClipThat/releases/latest/download/Clip-That-Setup.exe)** (free, 6 MB)
+This is Clip That written again in [Blood](https://github.com/anomalyco/blood), a new programming language, just to try it out. The normal app is on the [main branch](https://github.com/Sketch494/ClipThat).
 
-<img src="assets/panel.png" alt="The Clip That panel" width="340"> <img src="assets/options.png" alt="The settings page" width="340">
+<img src="assets/blood.png" alt="The panel in red" width="340">
 
-It runs in the tray and keeps the last bit of your screen and sound in memory. When it hears your phrase it saves that as a video, and a little "Clip saved" box slides in on the right. If you never say the phrase, nothing gets saved.
+It does the same job. Say your phrase and it saves the last bit of your screen. It uses the same settings and clips folder as the normal app, so you can go back and forth.
 
-- You can change the phrase or add more. A phrase can also have its own folder.
-- Clips can be anywhere from 5 seconds to 10 minutes long. Longer ones use more memory.
-- Alt+Shift+C opens the panel, where you can watch, copy or delete your clips.
-- Clips go in `Videos\Clip That`, sorted by game and then by month.
-- Your voice is only listened to on your own PC. Your mic isn't in the clips unless you turn that on.
+## Getting it
 
-Older versions needed the NVIDIA app. Since 1.3.0 it does its own recording, so you don't need that any more. If you're updating, click "Turn off NVIDIA Instant Replay" in the panel so your PC isn't recording twice.
+It comes with the normal [download](https://github.com/Sketch494/ClipThat/releases/latest/download/Clip-That-Setup.exe) since 1.4.0. If you already have Clip That, just update it.
 
-It has only been tested on an NVIDIA card so far. AMD and Intel should work too. If yours doesn't, please [say so](https://github.com/Sketch494/ClipThat/issues/new/choose).
+Open the panel and click "Switch to Blood". To go back, click "Switch to the main app". Only one of them runs at a time.
 
-## Installing
+## What's different
 
-You need Windows 10 or 11 with English (US) speech recognition.
+- The intro starts out normal, then blood gets on the logo. The icon by the clock changes with it.
+- Green things are red.
+- Clips open in your own video player, not inside the panel.
+- It tells you about new versions, but the normal app does the installing.
 
-Windows will probably warn you about the installer, because it isn't signed with a paid certificate. Click "More info", then "Run anyway".
-
-When there's a new version, a green bar shows up at the top of the panel. Click it to update.
-
-## Blood version
-
-There's also a test version written in [Blood](https://github.com/anomalyco/blood). It comes with the normal download, and you switch to it on the first page of the panel. More about it on the [blood branch](https://github.com/Sketch494/ClipThat/tree/blood).
-
-## If it isn't working
-
-**It doesn't hear me.** Open the panel and talk. If the green line under Microphone doesn't move, pick your mic by name instead of "Windows default".
-
-**The line moves but it doesn't clip.** Look under Listening, it shows what it thought you said. Turning on Whisper in the settings can help with words like "nvidia". It's a separate download.
-
-**It clips when I didn't ask.** Use a longer phrase. Three words or more is best.
-
-Anything else, [open an issue](https://github.com/Sketch494/ClipThat/issues/new/choose).
+Blood is still very early, so expect bugs. If something breaks, switch back and [tell me about it](https://github.com/Sketch494/ClipThat/issues/new/choose).
 
 ---
 
