@@ -1,0 +1,11 @@
+{
+  "version": "1.5.0",
+  "notes": "You can now set keys for saving clips and for each of your custom folders. You can also start and stop a recording with a button, a key, or by saying start recording and stop recording. And you can trim clips. Also fixed deleting a clip, which didn't always work.",
+  "pub_date": "2026-12-31T17:51:42.717Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQUtXY1k1NjF0OFZLUk1kNTE5a3VCeGdqMFV0dkpQRGxYL0ZKcHFvOVBXcVkxajNUL3hzWklpVlRWZHNMZkFRQlI1K2NLTnZBeXlLQjYrdi9aNTVEZHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM5NTAyCWZpbGU6Q2xpcCBUaGF0XzEuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjUuMApsRXErUEltSVVmLzFURVN2bXN5NkxUZ3kvbCttMXUxK3FmZkhhZlNGaG5aczBmUWhLK2xpOHUrYUJBYzBLV3dTbTg2WU14QS93MjJHVjFGNW5rYjBCdz09Cg==",
+      "url": "https://github.com/Sketch494/ClipThat/releases/download/v1.5.0/Clip-That-Setup.exe"
+    }
+  }
+}

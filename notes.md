@@ -1,0 +1,1 @@
+You can now set keys for saving clips and for each of your custom folders. You can also start and stop a recording with a button, a key, or by saying start recording and stop recording. And you can trim clips. Also fixed deleting a clip, which didn't always work.
