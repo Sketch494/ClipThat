@@ -1,0 +1,11 @@
+{
+  "version": "1.3.1",
+  "notes": "Phrases with their own folder now sort clips by game and month, the same as your main folder.",
+  "pub_date": "2026-12-31T07:42:12.121Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQUYzL212OW5xL29oMVhHMW5LdDJkVEdvZlF6RnhWNVRjajZyVnB6NEs2b1RsV1ArVElLQ2hsQnY4VVNmaXcxWDdhYzR2M0xNdG13cUFVdVczMU15SHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAyOTMxCWZpbGU6Q2xpcCBUaGF0XzEuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMQpoSHFabTdrRVdTcHNwNTVsbVUzcEhFR2dPU1I5c3BUelJGSXNpZXhZK2dZOUErMVc0TUpVb1BnWjZuUUs4Q0xORlJ3Y1MxaE5BRFNDbnN2RzgzLzBBUT09Cg==",
+      "url": "https://github.com/Sketch494/ClipThat/releases/download/v1.3.1/Clip-That-Setup.exe"
+    }
+  }
+}
