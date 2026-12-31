@@ -1,0 +1,11 @@
+{
+  "version": "1.4.0",
+  "notes": "There's now a test version of the app written in Blood. You can switch to it on the first page, and back again whenever you want.",
+  "pub_date": "2026-12-31T10:50:32.848Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXFlQlJzdVJEQURWenhoMVk2WGFwQ1BJRWs2SElJSjRiMzB5Tm43OHE3UmVic1RxUit5aE54S3RqRmxJOVhNOGMwYTdEOEl5TEdYdDlveVh3UU5pUUNGK1ZGUTY3NGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE0MjMyCWZpbGU6Q2xpcCBUaGF0XzEuNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMApWNFVYeFVGbGFxdXYwOHVqcUdsZk1wemJXV1BHVDhkQ0pOZEFRQjVJV2owVEZ4aVBScEoyZ2xTQmdEVktSMTR0bjNKYmFibmtlckxSUmZIQzZRejdBQT09Cg==",
+      "url": "https://github.com/Sketch494/ClipThat/releases/download/v1.4.0/Clip-That-Setup.exe"
+    }
+  }
+}
