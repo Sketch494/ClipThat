@@ -2,7 +2,7 @@
 
 Say "nvidia clip that" and it saves the last 30 seconds of your screen. No buttons.
 
-**[Download for Windows](https://github.com/Sketch494/Nvidia-Clip-That/releases/latest/download/Clip-That-Setup.exe)** (free, 4 MB)
+**[Download for Windows](https://github.com/Sketch494/ClipThat/releases/latest/download/Clip-That-Setup.exe)** (free, 4 MB)
 
 <img src="assets/panel.png" alt="The Clip That panel" width="340"> <img src="assets/options.png" alt="The settings page" width="340">
 
@@ -16,7 +16,7 @@ It runs in the tray and keeps the last bit of your screen and sound in memory. W
 
 Older versions needed the NVIDIA app. Since 1.3.0 it does its own recording, so you don't need that any more. If you're updating, click "Turn off NVIDIA Instant Replay" in the panel so your PC isn't recording twice.
 
-It has only been tested on an NVIDIA card so far. AMD and Intel should work too. If yours doesn't, please [say so](https://github.com/Sketch494/Nvidia-Clip-That/issues/new/choose).
+It has only been tested on an NVIDIA card so far. AMD and Intel should work too. If yours doesn't, please [say so](https://github.com/Sketch494/ClipThat/issues/new/choose).
 
 ## Installing
 
@@ -34,7 +34,7 @@ When there's a new version, a green bar shows up at the top of the panel. Click 
 
 **It clips when I didn't ask.** Use a longer phrase. Three words or more is best.
 
-Anything else, [open an issue](https://github.com/Sketch494/Nvidia-Clip-That/issues/new/choose).
+Anything else, [open an issue](https://github.com/Sketch494/ClipThat/issues/new/choose).
 
 ---
 
