@@ -2,7 +2,7 @@
 
 Say "nvidia clip that" and it saves the last 30 seconds of your screen. No buttons.
 
-**[Download for Windows](https://github.com/Sketch494/ClipThat/releases/latest/download/Clip-That-Setup.exe)** (free, 4 MB)
+**[Download for Windows](https://github.com/Sketch494/ClipThat/releases/latest/download/Clip-That-Setup.exe)** (free, 6 MB)
 
 <img src="assets/panel.png" alt="The Clip That panel" width="340"> <img src="assets/options.png" alt="The settings page" width="340">
 
@@ -25,6 +25,10 @@ You need Windows 10 or 11 with English (US) speech recognition.
 Windows will probably warn you about the installer, because it isn't signed with a paid certificate. Click "More info", then "Run anyway".
 
 When there's a new version, a green bar shows up at the top of the panel. Click it to update.
+
+## Blood version
+
+There's also a test version written in [Blood](https://github.com/anomalyco/blood). It comes with the normal download, and you switch to it on the first page of the panel. More about it on the [blood branch](https://github.com/Sketch494/ClipThat/tree/blood).
 
 ## If it isn't working
 
